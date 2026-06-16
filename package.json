@@ -1,0 +1,12 @@
+{
+  "name": "chess-terminal",
+  "version": "1.0.0",
+  "description": "Juego de ajedrez para la terminal con IA",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "chess.js": "^1.0.0"
+  }
+}
